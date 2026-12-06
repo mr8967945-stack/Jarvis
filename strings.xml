@@ -1,0 +1,3 @@
+<resources>
+    <string name="jarvis_device_admin_description">Allows Jarvis to lock the screen when you explicitly ask it to.</string>
+</resources>
